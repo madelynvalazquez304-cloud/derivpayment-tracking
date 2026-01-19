@@ -1,0 +1,5 @@
+{
+  "name": "Deriv Security Portal",
+  "description": "A secure multi-factor authentication flow for Deriv users, including login and two-step verification steps.",
+  "requestFramePermissions": []
+}
